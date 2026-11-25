@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Calque_2" data-name="Calque 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 513.1 128.13">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e41718;
+        font-family: MyriadPro-Bold, 'Myriad Pro';
+        font-size: 62px;
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #e41718;
+        stroke-miterlimit: 10;
+        stroke-width: 28px;
+      }
+
+      .cls-3 {
+        letter-spacing: .06em;
+      }
+
+      .cls-4 {
+        letter-spacing: .06em;
+      }
+
+      .cls-5 {
+        letter-spacing: .06em;
+      }
+    </style>
+  </defs>
+  <g id="Calque_1-2" data-name="Calque 1">
+    <text class="cls-1" transform="translate(76.36 86.44) scale(1.86 1)"><tspan class="cls-4" x="0" y="0">lel</tspan><tspan class="cls-5" x="78.18" y="0">o</tspan><tspan class="cls-3" x="117.92" y="0">go</tspan></text>
+    <rect class="cls-2" x="54.57" y="14" width="407.09" height="100.13"/>
+    <rect class="cls-2" x="14" y="29.39" width="485.1" height="69.35"/>
+  </g>
+</svg>
