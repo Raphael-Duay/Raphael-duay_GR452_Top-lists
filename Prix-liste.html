@@ -53,6 +53,18 @@
         tr:hover {
             background-color: #b5cad8;
         }
+
+        .spoiler {
+            opacity: 0;
+            transition: opacity 0.2s ease;
+            transition: opacity 5s ease-out;
+        }
+
+        tr:hover .spoiler {
+            opacity: 1;
+            transition: opacity 0.2s ease-in; 
+        }
+    
     </style>
 </head>
 
@@ -84,7 +96,7 @@
 
         <tr>
             <td>We Design, You Help</td>
-            <td>1500 EUR</td>
+            <td><span class="spoiler">😅</span> 1500 EUR</td>
         </tr>
 
         <tr>

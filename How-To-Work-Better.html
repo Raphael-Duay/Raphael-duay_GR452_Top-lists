@@ -30,6 +30,29 @@
             width: 250px;
             border-radius: 25px;
         }
+
+li:hover {
+  animation-name: rotation;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+}
+
+@keyframes rotation {
+  from {
+    -webkit-transform: rotate(0deg);
+  }
+  to {
+    -webkit-transform: rotate(359deg);
+  }
+}
+
+         /* li:hover{
+            transform: scale(110%);
+            transform: rotate(360deg);
+            transition:all 0.5s ease-out;
+            } */
+
     </style>
 </head>
 
@@ -47,7 +70,9 @@
         <li>⑦ Admit mistakes</li>
         <li>⑧ Say it simple</li>
         <li>⑨ Be calm</li>
-        <li>⑩ Smile</li>
+        <li>
+            <a href="ComedianBadge.webp">⑩ Smile</a>
+        </li>
     </ol>
 
 
