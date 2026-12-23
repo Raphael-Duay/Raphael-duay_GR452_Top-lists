@@ -1,6 +1,6 @@
 nav#panel{
-	background-color: aqua;
-	border: 1px solid #f1357A;
+	background-color: rgb(255, 0, 0);
+	border: 1px solid #0080b2;
 	background: #fff9;
 	max-width: max-content;
 	position: fixed;
@@ -10,12 +10,12 @@ nav#panel{
 }
 nav#panel a {
 	color: inherit;
-	color: #f1357A;
+	color: #35f1e1;
 	text-decoration: none;
 	padding: 0.5rem;
 }
 nav#panel a:hover{
-	background-color: #f1357A;
+	background-color: #35f1e1;
 	color: #fff;
 }
 nav#panel s:visited{
