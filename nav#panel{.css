@@ -1,0 +1,23 @@
+nav#panel{
+	background-color: aqua;
+	border: 1px solid #17b3d3;
+	background: rgba(255, 255, 255, 0.6);
+	max-width: max-content;
+	position: fixed;
+	bottom: 1rem;
+	left: 1rem;
+	display: flex;
+}
+nav#panel a {
+	color: inherit;
+	color: #35d2f1;
+	text-decoration: none;
+	padding: 0.5rem;
+}
+nav#panel a:hover{
+	background-color: #35d2f1;
+	color: #ffffff;
+}
+nav#panel s:visited{
+	text-decoration: line-through;
+}
